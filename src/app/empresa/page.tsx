@@ -4,7 +4,6 @@ import Link from "next/link";
 import { Reveal } from "@/components/reveal";
 import { images } from "@/lib/images";
 import {
-  commercialSla,
   company,
   companyRif,
   contactAddress,
@@ -41,7 +40,7 @@ const pillars = [
   },
   {
     title: "Cómo cotizamos",
-    text: `Sin catálogo de precios públicos. Cada solicitud se arma con el alcance, la ubicación y la urgencia. ${commercialSla}`,
+    text: "Sin catálogo de precios públicos. Cada solicitud se arma con el alcance, la ubicación y la urgencia. Respondemos por WhatsApp o correo.",
   },
 ];
 
@@ -157,7 +156,6 @@ export default function EmpresaPage() {
               {address ? <li>Dirección: {address}</li> : null}
               {rif ? <li>RIF: {rif}</li> : null}
               <li>Región de foco: {company.region}</li>
-              <li>{commercialSla}</li>
             </ul>
             <p className="mt-6 text-xs leading-5 text-petroleum/60">
               {!rif

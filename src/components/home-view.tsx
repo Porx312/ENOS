@@ -15,9 +15,9 @@ import { LeadForm } from "@/components/lead-form";
 import { MobileStickyCta } from "@/components/mobile-sticky-cta";
 import { Reveal } from "@/components/reveal";
 import { TrackView } from "@/components/track-view";
-import { differentiators, homeFeaturedProducts, homeServices } from "@/lib/content";
+import { differentiators, homeFeaturedProducts, homeServices, partnerPaths } from "@/lib/content";
 import { images } from "@/lib/images";
-import { commercialSla, company, companyRif, contactAddress, contactEmail, phoneDisplay } from "@/lib/site";
+import { company, companyRif, contactAddress, contactEmail, phoneDisplay } from "@/lib/site";
 
 const icons = [Headset, Wrench, Package, HardHat];
 
@@ -36,7 +36,6 @@ export function HomeView() {
 
   const trustFacts = [
     { label: "Foco geográfico", value: company.region },
-    { label: "Respuesta comercial", value: commercialSla },
     {
       label: "Identidad",
       value: rif ? `${company.legalName} · RIF ${rif}` : company.legalName,
@@ -82,7 +81,6 @@ export function HomeView() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-3 text-sm font-bold text-petroleum">{commercialSla}</p>
               <div className="mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row">
                 <Link href="/contacto" className="btn-primary">
                   Pedir cotización ahora
@@ -238,7 +236,9 @@ export function HomeView() {
               </div>
               <div>
                 <p className="text-xs font-bold tracking-[0.16em] text-orange uppercase">02 · Respuesta</p>
-                <p className="mt-2 text-sm leading-6 text-muted">{commercialSla}</p>
+                <p className="mt-2 text-sm leading-6 text-muted">
+                  El equipo comercial responde por WhatsApp o correo con alcance, condiciones y plazo.
+                </p>
               </div>
               <div>
                 <p className="text-xs font-bold tracking-[0.16em] text-orange uppercase">03 · Ejecución</p>
@@ -301,6 +301,41 @@ export function HomeView() {
           </div>
         </section>
 
+        <section id="trabaja-con-nosotros" className="bg-mist">
+          <div className="mx-auto max-w-6xl px-5 py-16 lg:py-20">
+            <Reveal>
+              <p className="text-xs font-bold tracking-[0.18em] text-orange uppercase">Trabaja con nosotros</p>
+              <h2 className="mt-3 max-w-3xl font-display text-3xl font-extrabold tracking-tight text-petroleum uppercase sm:text-4xl">
+                ¿Quiere vender, alquilar o buscar maquinaria?
+              </h2>
+              <p className="mt-3 max-w-2xl text-muted">
+                Escríbanos. Evaluamos equipos y alianzas para operaciones en el oriente.
+              </p>
+            </Reveal>
+            <div className="mt-10 grid gap-6 md:grid-cols-3">
+              {partnerPaths.map((path) => (
+                <Reveal key={path.title} as="article" className="border border-line border-l-4 border-l-orange bg-paper p-5">
+                  <h3 className="font-display text-xl font-extrabold tracking-tight text-petroleum uppercase">
+                    {path.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-6 text-muted">{path.text}</p>
+                  <Link
+                    href={`/contacto?tipo=alianza&producto=${encodeURIComponent(path.producto)}`}
+                    className="mt-5 inline-flex items-center gap-1 text-sm font-bold text-petroleum hover:text-orange"
+                  >
+                    Escríbanos <ArrowRight className="h-4 w-4" />
+                  </Link>
+                </Reveal>
+              ))}
+            </div>
+            <div className="mt-8">
+              <Link href="/contacto?tipo=alianza" className="btn-primary">
+                Escríbanos
+              </Link>
+            </div>
+          </div>
+        </section>
+
         <section className="band-yellow">
           <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-5 py-14 lg:flex-row lg:items-center lg:py-16">
             <div className="max-w-2xl">
@@ -308,7 +343,7 @@ export function HomeView() {
                 ¿Qué necesita tu operación?
               </h2>
               <p className="mt-3 text-petroleum/75">
-                Cuéntanos qué equipo, suministro o servicio necesitas. {commercialSla}
+                Cuéntanos qué equipo, suministro o servicio necesitas.
               </p>
             </div>
             <Link href="/contacto" className="btn-dark shrink-0">

@@ -31,13 +31,6 @@ export const homeServices = [
     image: images.venta,
   },
   {
-    title: "Importación por encargo",
-    text: "Maquinaria desde China según especificación, sin catálogo fijo.",
-    href: "/importacion",
-    tipo: "importacion" as RequestTypeId,
-    image: images.transporte,
-  },
-  {
     title: "Servicios en sitio",
     text: "Asistencia técnica y soporte especializado directamente en las instalaciones del cliente.",
     href: "/servicios",
@@ -161,4 +154,23 @@ export const homeFeaturedProducts = [
   products[5],
   products[7],
   products[10],
+] as const;
+
+/** Alianza comercial: vender / alquilar flota / buscar maquinaria. */
+export const partnerPaths = [
+  {
+    title: "Vender equipos",
+    text: "Tiene maquinaria para oferta o liquidación.",
+    producto: "Vender equipos",
+  },
+  {
+    title: "Alquilar su flota",
+    text: "Quiere poner equipos en alquiler con nosotros.",
+    producto: "Alquilar su flota",
+  },
+  {
+    title: "Buscar maquinaria",
+    text: "Necesita un equipo concreto; lo cotizamos.",
+    producto: "Buscar maquinaria",
+  },
 ] as const;

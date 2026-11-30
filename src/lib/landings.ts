@@ -72,7 +72,7 @@ const steps: InfoCard[] = [
   },
   {
     title: "Reciba la cotización",
-    text: "El equipo comercial responde por WhatsApp o correo en horario laboral, normalmente en menos de 30 minutos, con alcance, condiciones y plazo.",
+    text: "El equipo comercial responde por WhatsApp o correo con alcance, condiciones y plazo.",
   },
   {
     title: "Ejecución en sitio",
@@ -115,7 +115,7 @@ export const landings: Landing[] = [
     eyebrow: "Alquiler",
     title: "Maquinaria y equipos para su operación",
     subtitle:
-      "Vacuum y cisternas, grúas con operador certificado, soldadura y transporte de campo para industria energética en el oriente. Respondemos en horario comercial. Indique sitio, fecha y capacidad.",
+      "Vacuum y cisternas, grúas con operador certificado, soldadura y transporte de campo para industria energética en el oriente. Indique sitio, fecha y capacidad.",
     whatsappMessage: "Hola, quiero cotizar alquiler de equipos.",
     requestType: "alquiler",
     imageKey: "alquiler",
@@ -202,7 +202,7 @@ export const landings: Landing[] = [
     eyebrow: "Alquiler · Vacuum y cisternas",
     title: "Vacuum y cisternas para efluentes e hidrocarburos",
     subtitle:
-      "Manejo, transporte y disposición en el oriente. Respondemos en horario comercial. Indique fluido, volumen, sitio y fecha.",
+      "Manejo, transporte y disposición en el oriente. Indique fluido, volumen, sitio y fecha.",
     whatsappMessage: "Hola, quiero cotizar alquiler de vacuum o cisterna.",
     requestType: "alquiler",
     imageKey: "vacuum",
@@ -283,7 +283,7 @@ export const landings: Landing[] = [
     eyebrow: "Alquiler · Grúas",
     title: "Grúas industriales con operador certificado",
     subtitle:
-      "Izaje de carga pesada para montaje, mantenimiento y paradas en el oriente. Respondemos en horario comercial. Indique capacidad, sitio y fecha.",
+      "Izaje de carga pesada para montaje, mantenimiento y paradas en el oriente. Indique capacidad, sitio y fecha.",
     whatsappMessage: "Hola, quiero cotizar alquiler de grúa.",
     requestType: "alquiler",
     imageKey: "gruas",
@@ -803,127 +803,8 @@ export const landings: Landing[] = [
       },
     ],
     related: [
-      { href: "/importacion", label: "Importar maquinaria desde China" },
       { href: "/alquiler", label: "Alquilar en lugar de comprar" },
       { href: "/suministros", label: "Comprar repuestos" },
-    ],
-  },
-  {
-    path: "importacion",
-    line: "Importación por encargo",
-    metaTitle: "Importación de maquinaria desde China",
-    metaDescription:
-      "Cotice importación por encargo de maquinaria desde China: procura según especificación, sin catálogo fijo.",
-    eyebrow: "Importación · China",
-    title: "Maquinaria desde China, por encargo",
-    subtitle:
-      "Si el equipo no está en plaza, lo cotizamos por encargo desde China según su especificación. Hoy el origen de procura es China.",
-    whatsappMessage: "Hola, quiero cotizar importación por encargo de maquinaria desde China.",
-    requestType: "importacion",
-    imageKey: "transporte",
-    trust: ["Por encargo", "Origen China", "Según especificación", "Sin catálogo fijo"],
-    audience,
-    offers: [
-      {
-        title: "Maquinaria industrial",
-        text: "Equipos de producción, mantenimiento o apoyo a planta que deba traerse bajo pedido.",
-      },
-      {
-        title: "Según su ficha técnica",
-        text: "La cotización sale de la especificación, capacidad y condición que usted indique.",
-      },
-      {
-        title: "Procura en China",
-        text: "Por ahora la importación por encargo se gestiona desde proveedores en China.",
-      },
-    ],
-    steps: [
-      {
-        title: "Describa el equipo",
-        text: "Tipo de máquina, capacidad, norma si aplica y para cuándo lo necesita.",
-      },
-      {
-        title: "Reciba la cotización",
-        text: "El equipo comercial responde con alcance, condiciones y plazo estimado de importación.",
-      },
-      {
-        title: "Encargo e importación",
-        text: "Si acepta, se gestiona la compra en China y el proceso de llegada a su zona.",
-      },
-    ],
-    reasons: [
-      {
-        title: "Por encargo, no de showroom",
-        text: "No publicamos stock ni precios fijos. Cada pedido se arma a medida.",
-      },
-      {
-        title: "China como origen actual",
-        text: "La línea está enfocada en procura desde China. Si necesita otro origen, indíquelo y lo evaluamos.",
-      },
-      {
-        title: "Especificación primero",
-        text: "Sin dato técnico mínimo no hay cotización seria de importación.",
-      },
-      {
-        title: "Zona de entrega",
-        text: "Confirmamos si podemos atender la ubicación donde necesita el equipo.",
-      },
-    ],
-    faqs: [
-      plazo,
-      cobertura,
-      {
-        question: "¿Importan desde otros países además de China?",
-        answer:
-          "Por ahora esta línea está enfocada en China. Si requiere otro origen, indíquelo en la solicitud y confirmamos si podemos gestionarlo.",
-      },
-      {
-        question: "¿Tienen catálogo o precios publicados?",
-        answer:
-          "No. La importación es por encargo: se cotiza según el equipo, la especificación y el plazo que usted indique.",
-      },
-    ],
-    fields: [
-      {
-        name: "tipo_maquina",
-        label: "Tipo de máquina",
-        type: "text",
-        required: true,
-        placeholder: "Ej. compresor, torneado, equipo de producción",
-      },
-      {
-        name: "capacidad",
-        label: "Capacidad o especificación",
-        type: "textarea",
-        required: true,
-        placeholder: "Capacidad, modelo de referencia, norma o ficha que ya tenga",
-      },
-      {
-        name: "condicion",
-        label: "Condición buscada",
-        type: "select",
-        required: false,
-        options: ["Nueva", "Usada", "La que tengan disponible"],
-      },
-      {
-        name: "plazo",
-        label: "Plazo deseado",
-        type: "text",
-        required: false,
-        placeholder: "Opcional · Ej. en 90 días",
-      },
-      {
-        name: "cobertura",
-        label: "Ubicación / zona de entrega",
-        type: "textarea",
-        required: true,
-        placeholder: "Estado, municipio, planta o puerto de referencia. Confirmamos si podemos atender esa zona.",
-      },
-    ],
-    related: [
-      { href: "/maquinaria", label: "Comprar maquinaria en plaza" },
-      { href: "/suministros", label: "Comprar suministros" },
-      { href: "/alquiler", label: "Alquilar equipos" },
     ],
   },
   {
@@ -1053,11 +934,6 @@ export const landings: Landing[] = [
         title: "Comprar maquinaria",
         text: "Equipos de producción, mantenimiento y refinación.",
         href: "/maquinaria",
-      },
-      {
-        title: "Importación por encargo",
-        text: "Maquinaria desde China según especificación.",
-        href: "/importacion",
       },
       {
         title: "Pedir un servicio",

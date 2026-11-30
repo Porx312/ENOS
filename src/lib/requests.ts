@@ -24,16 +24,16 @@ export const requestTypes = [
     emailEnv: "LEAD_EMAIL_EQUIPOS",
   },
   {
-    id: "importacion",
-    label: "Importación por encargo",
-    department: "Importación",
-    emailEnv: "LEAD_EMAIL_IMPORTACION",
-  },
-  {
     id: "servicios",
     label: "Servicios en sitio",
     department: "Servicios",
     emailEnv: "LEAD_EMAIL_SERVICIOS",
+  },
+  {
+    id: "alianza",
+    label: "Venta, alquiler o búsqueda de maquinaria",
+    department: "Alianzas / equipos",
+    emailEnv: "LEAD_EMAIL_ALIANZA",
   },
   {
     id: "otra",

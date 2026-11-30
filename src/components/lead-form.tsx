@@ -7,7 +7,7 @@ import { CheckCircle2, Loader2, MessageCircle, Package, X } from "lucide-react";
 import { LEAD_PENDING_KEY, QUOTE_MESSAGE_KEY, readUtm, track } from "@/lib/campaign";
 import type { ExtraField } from "@/lib/landings";
 import { getRequestType, requestTypes, type RequestTypeId } from "@/lib/requests";
-import { commercialSla, whatsappHref } from "@/lib/site";
+import { whatsappHref } from "@/lib/site";
 import { WhatsAppLink } from "@/components/whatsapp-link";
 
 const inputClass =
@@ -260,8 +260,7 @@ export function LeadForm({
     >
       <h2 className="font-display text-3xl font-extrabold tracking-tight text-petroleum uppercase">{title}</h2>
       <p className="mt-2 text-sm leading-6 text-muted">
-        Complete los datos. La solicitud se envía al departamento correspondiente y se abre WhatsApp con el resumen.{" "}
-        {commercialSla}
+        Complete los datos. La solicitud se envía al departamento correspondiente y se abre WhatsApp con el resumen.
       </p>
       {errors.form ? (
         <p className="mt-4 rounded-md bg-mist px-3 py-2 text-sm text-ink" role="alert">

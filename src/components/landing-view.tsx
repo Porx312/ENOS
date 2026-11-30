@@ -8,8 +8,6 @@ import { Reveal } from "@/components/reveal";
 import { TrackView } from "@/components/track-view";
 import { images } from "@/lib/images";
 import type { InfoCard, Landing } from "@/lib/landings";
-import { commercialSla } from "@/lib/site";
-
 export function LandingView({ landing }: { landing: Landing }) {
   const image = images[landing.imageKey];
 
@@ -28,7 +26,6 @@ export function LandingView({ landing }: { landing: Landing }) {
                 {landing.title}
               </h1>
               <p className="mt-5 max-w-xl text-base leading-7 text-muted sm:text-lg">{landing.subtitle}</p>
-              <p className="mt-3 max-w-xl text-sm font-bold text-petroleum">{commercialSla}</p>
               <div className="mt-7 flex flex-col gap-3 sm:flex-row">
                 <a href="#cotizar" className="btn-primary">
                   Cotizar mi operación
@@ -156,8 +153,7 @@ export function LandingView({ landing }: { landing: Landing }) {
                 Listo para cotizar
               </h2>
               <p className="mt-3 max-w-xl text-petroleum/75">
-                Use el formulario de esta página. {commercialSla} La solicitud se abre en WhatsApp con el contexto de
-                esta línea.
+                Use el formulario de esta página. La solicitud se abre en WhatsApp con el contexto de esta línea.
               </p>
             </div>
             <a href="#cotizar" className="btn-dark shrink-0">

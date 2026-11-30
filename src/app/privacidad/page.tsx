@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import {
-  commercialSla,
   company,
   companyRif,
   contactAddress,
@@ -46,7 +45,7 @@ export default function PrivacyPage() {
             {company.legalName}
             {rif ? <> (RIF {rif})</> : null} trata los datos que usted envía en el formulario de cotización con la
             finalidad de responder a su solicitud comercial, preparar una oferta y contactarle por teléfono, correo o
-            WhatsApp. {commercialSla}
+            WhatsApp.
           </p>
 
           {(address || rif) && (

@@ -6,11 +6,6 @@ export const company = {
     "Procura, alquiler de equipos y soporte operacional para la industria energética, petrolera e industrial en el oriente del país.",
 };
 
-/** Compromiso comercial público (horario laboral). Ajustable por env. */
-export const commercialSla =
-  process.env.NEXT_PUBLIC_COMMERCIAL_SLA?.trim() ||
-  "Respondemos en horario comercial, normalmente en menos de 30 minutos.";
-
 export function phoneDisplay() {
   return process.env.NEXT_PUBLIC_PHONE_DISPLAY?.trim() ?? "";
 }
@@ -86,7 +81,6 @@ export const serviceLinks = [
   { href: "/suministros", label: "Repuestos y suministros" },
   { href: "/epp", label: "Equipos de protección personal" },
   { href: "/maquinaria", label: "Venta de equipos" },
-  { href: "/importacion", label: "Importación por encargo" },
   { href: "/servicios", label: "Servicios en sitio" },
 ] as const;
 
