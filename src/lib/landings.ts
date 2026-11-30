@@ -128,7 +128,7 @@ export const landings: Landing[] = [
         href: "/alquiler/vacuum-cisternas",
       },
       {
-        title: "Grúas industriales",
+        title: "Grúas",
         text: "Izaje de carga pesada con operadores certificados.",
         href: "/alquiler/gruas",
       },
@@ -179,7 +179,7 @@ export const landings: Landing[] = [
         required: true,
         options: [
           "Vacuum o cisterna",
-          "Grúa industrial",
+          "Grúa",
           "Máquina de soldar",
           "Transporte o campamento",
           "Otro",
@@ -277,11 +277,11 @@ export const landings: Landing[] = [
   {
     path: "alquiler/gruas",
     line: "Alquiler de grúas",
-    metaTitle: "Alquiler de grúas industriales",
+    metaTitle: "Alquiler de grúas",
     metaDescription:
-      "Cotice grúas industriales para izaje de carga pesada, con operador certificado, en el oriente del país.",
+      "Cotice grúas para izaje de carga pesada, con operador certificado, en el oriente del país.",
     eyebrow: "Alquiler · Grúas",
-    title: "Grúas industriales con operador certificado",
+    title: "Grúas con operador certificado",
     subtitle:
       "Izaje de carga pesada para montaje, mantenimiento y paradas en el oriente. Indique capacidad, sitio y fecha.",
     whatsappMessage: "Hola, quiero cotizar alquiler de grúa.",
@@ -332,7 +332,7 @@ export const landings: Landing[] = [
       },
     ],
     fields: [
-      { name: "equipo", label: "Equipo", type: "hidden", value: "Grúa industrial" },
+      { name: "equipo", label: "Equipo", type: "hidden", value: "Grúa" },
       {
         name: "capacidad",
         label: "Capacidad de izaje",

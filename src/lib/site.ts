@@ -86,7 +86,7 @@ export const serviceLinks = [
 
 export const alquilerSubLinks = [
   { href: "/alquiler/vacuum-cisternas", label: "Vacuum y cisternas" },
-  { href: "/alquiler/gruas", label: "Grúas industriales" },
+  { href: "/alquiler/gruas", label: "Grúas" },
   { href: "/alquiler/soldadura", label: "Soldadura" },
   { href: "/alquiler/transporte", label: "Transporte y campamentos" },
 ] as const;

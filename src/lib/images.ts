@@ -37,7 +37,7 @@ export const images = {
   },
   gruas: {
     src: "/images/product-gruas-v2.jpg",
-    alt: "Grúa torre amarilla en obra",
+    alt: "Grúa amarilla en obra",
   },
   soldadura: {
     src: "/images/product-soldadura-v2.jpg",

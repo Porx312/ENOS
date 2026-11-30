@@ -68,7 +68,7 @@ export const products = [
     image: images.vacuum,
   },
   {
-    name: "Grúas industriales",
+    name: "Grúas",
     text: "Izaje de carga pesada con operador certificado.",
     tipo: "alquiler" as RequestTypeId,
     href: "/alquiler/gruas",
