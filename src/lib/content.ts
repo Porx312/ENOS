@@ -75,25 +75,53 @@ export const products = [
     image: images.gruas,
   },
   {
-    name: "Máquinas de soldar 300A–400A+",
-    text: "Equipos de alta capacidad para tubería y estructura.",
-    tipo: "alquiler" as RequestTypeId,
-    href: "/alquiler/soldadura",
-    image: images.soldadura,
-  },
-  {
-    name: "Camionetas 4x4 y transporte",
-    text: "Flota de carga y unidades de trabajo para operaciones de campo.",
+    name: "Pickup 4x4",
+    text: "Unidades 4x4 para traslado de personal y apoyo en operaciones de campo.",
     tipo: "alquiler" as RequestTypeId,
     href: "/alquiler/transporte",
-    image: images.transporte,
+    image: images.pickup,
+  },
+  {
+    name: "Retroexcavadora",
+    text: "Excavación, zanjas y movimiento de tierra en obra e instalaciones.",
+    tipo: "alquiler" as RequestTypeId,
+    href: "/alquiler",
+    image: images.retroexcavadora,
+  },
+  {
+    name: "Pala cargadora",
+    text: "Carga y movimiento de materiales en patio, planta y operación de campo.",
+    tipo: "alquiler" as RequestTypeId,
+    href: "/alquiler",
+    image: images.pala,
+  },
+  {
+    name: "Camiones de carga",
+    text: "Transporte de materiales y equipos hacia el sitio de la operación.",
+    tipo: "alquiler" as RequestTypeId,
+    href: "/alquiler/transporte",
+    image: images.camionCarga,
   },
   {
     name: "Campamentos móviles",
     text: "Tráilers y campamentos para permanencia del personal en sitio.",
     tipo: "alquiler" as RequestTypeId,
     href: "/alquiler/transporte",
-    image: images.transporte,
+    image: images.campamentos,
+  },
+  {
+    name: "Suministros energéticos",
+    text: "Repuestos, consumibles e insumos para operaciones energéticas y petroleras.",
+    tipo: "repuestos" as RequestTypeId,
+    href: "/suministros",
+    image: images.suministrosEnergeticos,
+  },
+  {
+    name: "Máquinas de soldar 300A–400A+",
+    text: "Equipos de alta capacidad para tubería y estructura.",
+    tipo: "alquiler" as RequestTypeId,
+    href: "/alquiler/soldadura",
+    image: images.soldadura,
   },
   {
     name: "Indumentaria ignífuga",
@@ -146,14 +174,16 @@ export const products = [
   },
 ] as const;
 
-/** Flagships en home (home más corta; el resto vive en landings). */
+/** Flagships en home: maquinaria de campo + suministros energéticos. */
 export const homeFeaturedProducts = [
-  products[0],
-  products[1],
-  products[2],
-  products[5],
-  products[7],
-  products[10],
+  products[0], // vacuum
+  products[1], // grúas
+  products[2], // pickup 4x4
+  products[3], // retroexcavadora
+  products[4], // pala cargadora
+  products[5], // camiones de carga
+  products[6], // campamentos
+  products[7], // suministros energéticos
 ] as const;
 
 /** Alianza comercial: vender / alquilar flota / buscar maquinaria. */

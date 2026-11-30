@@ -19,6 +19,10 @@ export const images = {
     src: "/images/service-suministros-v2.jpg",
     alt: "Almacén de repuestos y suministros industriales",
   },
+  suministrosEnergeticos: {
+    src: "/images/product-suministros-energeticos.jpg",
+    alt: "Suministros energéticos e insumos para industria petrolera",
+  },
   epp: {
     src: "/images/service-epp-v2.jpg",
     alt: "Equipos de protección personal industriales",
@@ -42,6 +46,30 @@ export const images = {
   transporte: {
     src: "/images/product-transporte-v2.jpg",
     alt: "Transporte de contenedores e importación",
+  },
+  pickup: {
+    src: "/images/product-pickup-4x4.jpg",
+    alt: "Pickup 4x4 para operaciones de campo",
+  },
+  retroexcavadora: {
+    src: "/images/product-retroexcavadora.jpg",
+    alt: "Retroexcavadora amarilla en obra industrial",
+  },
+  jumbo: {
+    src: "/images/product-jumbo.jpg",
+    alt: "Jumbo de perforación para mina y túneles",
+  },
+  pala: {
+    src: "/images/product-pala-cargadora.jpg",
+    alt: "Pala cargadora amarilla en patio industrial",
+  },
+  camionCarga: {
+    src: "/images/product-camion-carga.jpg",
+    alt: "Camión de carga para transporte industrial",
+  },
+  campamentos: {
+    src: "/images/product-campamentos.jpg",
+    alt: "Campamentos móviles en sitio de operaciones",
   },
   calzado: {
     src: "/images/product-calzado-v2.jpg",
